@@ -1,0 +1,53 @@
+.beame_statement .Privacy {
+    margin-top: 67px;
+    margin-bottom: 50px;
+}
+.beame_statement .pc {
+  width: 100%;
+}
+.beame_statement .move {
+  display: none;
+}
+
+.beame_statement .data > h2 {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+.beame_statement .data > p {
+  padding: 0 33px;
+  font-size: 20px;
+  line-height: 30px;
+}
+.beame_statement .data > p > span {
+  font-weight: 700;
+}
+.beame_statement .el-divider {
+  background-color: #00e467;
+  margin-bottom: 80px;
+}
+@media all and (max-width: 992px) {
+  .beame_statement .data > h2 {
+    margin-left: 10px;
+  }
+  .beame_statement .data > p {
+    padding: 0 10px;
+  }
+}
+@media all and (max-width: 570px) {
+  .beame_statement .Privacy {
+    margin-top: 42px;
+  }
+  .beame_statement .pc {
+    display: none;
+  }
+  .beame_statement .move {
+    display: block;
+    width: 97%;
+  }
+  .beame_statement .data > h2 {
+    font-size: 21px;
+  }
+  .beame_statement .data > p {
+    font-size: 14px;
+  }
+}

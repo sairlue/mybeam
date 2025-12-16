@@ -1,0 +1,244 @@
+
+.beame_blog_detail .blog-detail-title{
+    position: absolute;
+    top: 38%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 48px;
+}
+
+.beame_blog_detail .blog-detail-textImg-column{
+    padding: 0 180px 60px;
+    margin: 0 auto;
+    margin-top: -120px;
+    position: relative;
+}
+
+.beame_blog_detail .blog-detail-textImg-column > img{
+    border-top-right-radius: 110px;
+    border-bottom-left-radius: 110px;
+    width: 100%;
+}
+
+.beame_blog_detail .blog-detail-textImg-column .blog-asset-4{
+    position: absolute;
+    top: -10%;
+    right: 5%;
+}
+
+.beame_blog_detail .blog-detail-textImg-column .blog-asset-3{
+    position: absolute;
+    top: 45%;
+    left: 6%;
+}
+
+.beame_blog_detail .blog-detail-text{
+    text-align: center;
+}
+
+.beame_blog_detail .blog-detail-textImg-column > p,
+.beame_blog_detail .blog-detail-textImg-row p,
+.beame_blog_detail .page-prev,
+.beame_blog_detail .page-next{
+    text-align: justify;
+    font-size: 16px;
+    color: #323E48;
+}
+
+.beame_blog_detail .blog-detail-text{
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+}
+
+.beame_blog_detail .blog-detail-date,
+.beame_blog_detail .blog-detail-name{
+    font-size: 14px;
+    color: #000000;
+    border-right: 3px solid #000000;
+}
+
+.beame_blog_detail .blog-detail-date{
+ padding-right: 1rem;
+}
+
+.beame_blog_detail .blog-detail-name{
+    padding: 0 1rem;
+}
+
+.beame_blog_detail .blog-detail-braces{
+    font-size: 16px;
+    color: #00E467;
+    padding-left: 1rem;
+    text-transform: uppercase;
+}
+
+.beame_blog_detail .blog-detail-textImg-row{
+    padding: 0 180px 60px;
+}
+
+.beame_blog_detail .blog-detail-textImg-row > p{
+    padding: 1rem 2rem;
+}
+
+.beame_blog_detail .blog-detail-textImg-row img{
+    width: 100%;
+    border-top-right-radius: 110px;
+}
+
+.beame_blog_detail .blog-detail-textImg-row .row .col-lg-6:last-child{
+    align-self: center;
+}
+
+.beame_blog_detail .blog-social-icon-section{
+    border-bottom: 1px solid #D9D9D9;
+    padding-bottom: 3rem;
+}
+
+.beame_blog_detail .blog-social-icon-section > a:last-of-type > img{
+    width: 45px;
+    height: 45px;
+}
+
+.beame_blog_detail .blog-social-icon-section > img:last-of-type{
+    width: 35px;
+    height: 35px;
+}
+
+.beame_blog_detail .blog-social-icon-section a > img,
+.beame_blog_detail .blog-social-icon-section > img{
+    width: 50px;
+    height: 50px;
+}
+
+.beame_blog_detail .blog-social-icon-section p{
+    font-size: 18px;
+}
+
+.beame_blog_detail .route-link-wrapper{
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 20px 120px;
+}
+
+.beame_blog_detail .icon-text-container{
+    display: flex;
+    align-items: center;
+}
+
+.beame_blog_detail .page-next,
+.beame_blog_detail .page-prev{
+    text-transform: uppercase;
+}
+
+.beame_blog_detail .page-next{
+    text-align: right;
+}
+
+.beame_blog_detail .el-icon-caret-left{
+    padding-right: 1rem;
+}
+
+.beame_blog_detail .el-icon-caret-right{
+    padding-left: 1rem;
+}
+
+.beame_blog_detail .icon-text-container > span{
+    font-size: 24px;
+    color: #323E48;
+    text-transform: capitalize;
+}
+
+.beame_blog_detail .icon-text-container > p.page-next,
+.beame_blog_detail .icon-text-container > p.page-prev{
+    display: none;
+}
+
+@media all and (max-width: 1400px) {
+    .beame_blog_detail .blog-detail-title{
+        font-size: 30px;
+    }
+}
+
+@media all and (max-width: 992px) {
+    .beame_blog_detail .blog-detail-title{
+        font-size: 18px;
+        top: 50%;
+    }
+}
+
+@media (max-width: 835px){
+    .beame_blog_detail .blog-detail-textImg-column{
+        padding: 0 80px 60px;
+        margin-top: -50px;
+    }
+    .beame_blog_detail .blog-detail-textImg-row{
+        padding: 0 80px 60px;
+    }
+
+    .beame_blog_detail .blog-detail-textImg-row .col-lg-6:last-child{
+        padding-top: 1rem;
+    }
+
+    .beame_blog_detail .blog-detail-textImg-row > p{
+        padding: 0 1rem 1rem;
+    }
+    .beame_blog_detail .blog-detail-textImg-column .blog-asset-4,
+    .beame_blog_detail .blog-detail-textImg-column .blog-asset-3{
+        display: none;
+    }
+
+    .beame_blog_detail .icon-text-container > span{
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 570px){
+    .beame_blog_detail .top > img{
+      height: 200px;
+    }
+    .beame_blog_detail .blog-detail-title{
+      top: 40%;
+    }
+}
+
+@media (max-width: 481px){
+    .beame_blog_detail .blog-detail-textImg-column,
+    .beame_blog_detail .blog-detail-textImg-row{
+        padding: 0 20px 40px;
+    }
+
+    .beame_blog_detail .blog-detail-textImg-column > img{
+        border-top-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+    }
+
+    .beame_blog_detail .blog-detail-textImg-row .row .col-lg-6{
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .beame_blog_detail .blog-detail-textImg-row > p{
+        padding: 0;
+    }
+
+    .beame_blog_detail .icon-text-container > span{
+        display: none;
+    }
+
+    .beame_blog_detail .icon-text-container > p.page-next,
+    .beame_blog_detail .icon-text-container > p.page-prev{
+        display: inline-block;
+        margin-bottom: 0;
+    }
+
+    .route-link-wrapper .icon-text-container:hover p.page-next,
+    .route-link-wrapper .icon-text-container:hover p.page-prev{
+        color: #00E467;
+    }
+}
+
+@media (max-width: 391px){
+    .beame_blog_detail .blog-detail-braces{
+        font-size: 14px;
+    }
+}

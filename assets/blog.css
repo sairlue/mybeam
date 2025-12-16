@@ -1,0 +1,214 @@
+.beame_blog{
+    font-size: 16px;
+}
+
+.beame_blog .blog-banner{
+    position: absolute;
+    top: 0; 
+    width: 58%;
+    padding: 95px 0 0 80px;
+}
+
+.beame_blog .blog-banner h1{
+    color: #323E48;
+    font-size: 48px;
+}
+
+.beame_blog .blog-banner p{
+    font-size: 24px;
+    color: #323E48;
+}
+
+.beame_blog .dentist-office{
+    padding: 80px 90px;
+    margin: 0 auto;
+}
+
+.beame_blog .dentist-img{
+    z-index: 1;
+    margin-top: -152px;
+}
+
+.beame_blog .dentist-img img{
+    width: 100%;
+    border-top-right-radius: 80px;
+    border-bottom-left-radius: 80px;
+}
+
+.beame_blog .dentist-date{
+    font-size: 18px;
+    color: #323E48;
+}
+
+.beame_blog .dentist-date span{
+    color: #00E467;
+    font-size: 48px;
+    border-top: 5px solid #323E48;
+    display: block;
+}
+
+.beame_blog .dentist-office .col-lg-2{
+    text-align: center;
+}
+
+.beame_blog .dentist-name{
+    font-size: 16px;
+    color: #000000;
+}
+
+.beame_blog .dentist-name span{
+    font-size: 14px;
+    color: #00E467;
+    text-transform: uppercase;
+    padding-right: 10px;
+    border-right: 2px solid #323e48;
+}
+
+.beame_blog .dentist-title{
+    font-size: 24px;
+    color: #323E48;
+    padding: 20px 0;
+    line-height: 120%;
+}
+
+.beame_blog .dentist-description{
+    font-size: 16px;
+    color:  #323E48;
+    padding-bottom: 35px;
+}
+
+.beame_blog .read-more-btn{
+    font-size: 18px;
+    color: #323E48;
+    text-transform: capitalize;
+}
+
+.beame_blog .read-more-btn:hover{
+    color: #00E467!important;
+}
+
+.beame_blog .col-lg-4 .dentist-img{
+    margin-top: 0;
+}
+
+.beame_blog .row.dentist-office .col-lg-4{
+    position: relative;
+    padding-bottom: 2rem;
+}
+
+.beame_blog .blog-date-img-wrapper{
+    position: relative;
+}
+
+.beame_blog .col-lg-4 .dentist-date{
+    background-color: #FFFFFF;
+    position: absolute;
+    bottom: 0;
+    text-align: center;
+    width: 30%;
+}
+
+.beame_blog .col-lg-4 .dentist-name{
+    padding-top: 1rem;
+}
+
+.beame_blog .pagination-wrapper{
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.beame_blog a.page-link{
+    border-radius: 50%;
+    min-width: 35px;
+    height: 35px;
+    font-size: 16px;
+    border: 0;
+}
+
+.beame_blog .page-link:focus{
+    box-shadow: none;
+    background-color: white;
+}
+
+.beame_blog .page-link:hover{
+    background-color: #fff;
+    border-color: #fff;
+}
+
+.beame_blog .page-item.active .page-link{
+    text-align: center;
+    color: #323E48;
+    border: 1px solid #00E467;
+    border-radius: 50%;
+    height: 35px;
+    min-width: 35px;
+    background-color: white;
+    border-color: #00E467;
+}
+
+.beame_blog .page-item:last-child .page-link,
+.beame_blog .page-item:first-child .page-link{
+    border-radius: 50%;
+}
+
+@media (max-width: 1367px){
+    .beame_blog .blog-banner{
+        padding: 60px 0 0 80px;
+    }
+}
+
+@media (max-width: 950px){
+    .beame_blog .blog-banner p{
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 836px){
+    .beame_blog .dentist-img{
+        margin-top: 0;
+    }
+    .beame_blog .dentist-date span{
+        border-top: 0;
+    }
+
+    .blog-banner{
+        padding: 25px 0 0 80px;
+    }
+}
+
+@media (max-width: 741px){
+    .beame_blog .blog-banner h1{
+        font-size: 30px;
+    }
+
+    .beame_blog .blog-banner p{
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 570px){
+    .beame_blog .blog-banner{
+        width: auto;
+        top: 16%;
+        padding: 0 0 0 50px;
+    }
+}
+
+@media (max-width: 557px){
+    .beame_blog .blog-banner{
+        padding: 0 20px 0 35px;
+    }
+    .beame_blog .dentist-office{
+        padding: 30px 20px;
+    }
+    .beame_blog .pagination-wrapper .el-pagination{
+        /* white-space: normal; */
+    }
+}
+
+@media (max-width: 341px){
+    .beame_blog .dentist-img img{
+        border-top-right-radius: 50px;
+        border-bottom-left-radius: 50px;
+    }
+}

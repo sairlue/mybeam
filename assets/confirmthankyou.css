@@ -1,0 +1,47 @@
+.beame_thankyou .top {
+    margin-top: 110px;
+}
+
+.beame_thankyou .confirmation-thankyou-container h2{
+    font-size: 24px;
+    text-transform: capitalize;
+    color: #000000;
+    margin-top: 1rem;
+}
+
+.beame_thankyou .confirmation-thankyou-container p{
+    font-size: 16px;
+    color:#000000;
+    margin: 1rem 0;
+}
+
+.beame_thankyou .left-star-small{
+    position: relative;
+    top: 50px;
+    left: -90px;
+}
+
+.beame_thankyou .right-star-medium{
+    position: relative;
+    top: -44px;
+    left: 70px;
+}
+
+.beame_thankyou .right-star-xs{
+    position: relative;
+    top: 31px;
+    left: 40px;
+}
+
+@media (max-width: 361px){
+    .beame_thankyou .right-star-medium,
+    .beame_thankyou .right-star-xs{
+        left: 0;
+    }
+}
+
+@media (max-width: 331px){
+    .beame_thankyou .left-star-small{
+        left: -58px;
+    }
+}

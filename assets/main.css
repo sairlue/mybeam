@@ -1,0 +1,219 @@
+.beame_about .container-xl,
+.advantage-page .container-xl,
+.beame_blog .container-xl,
+.beame_blog_detail .container-xl,
+.beame_change .container-xl,
+.beame_clinic .container-xl,
+.beame_complete .container-xl,
+.beame_confirmmessage .container-xl,
+.beame_thankyou .container-xl,
+.beame_deny .container-xl,
+.beame_forget .container-xl,
+.home-page-en .container-xl,
+.home-page .container-xl,
+.invisible-page .container-xl,
+.beame_liaison .container-xl,
+.beame_periphery .container-xl,
+.beame_personal .container-xl,
+.beame_problem .container-xl,
+.process-page .container-xl,
+.beame_results .container-xl,
+.beame_screenshot .container-xl,
+.beame_sign .container-xl,
+.beame_statement .container-xl,
+.beame_terms .container-xl,
+.beame_time .container-xl,
+.beame_test .container-xl,
+.beame_payment .container-xl {
+  padding: 0;
+}
+
+.beame_about .row,
+.advantage-page .row,
+.beame_blog .row,
+.beame_blog_detail .row,
+.beame_change .row,
+.beame_edit .row,
+.beame_forget .row,
+.home-page-en .row,
+.home-page .row,
+.invisible-page .row,
+.beame_periphery .row,
+.beame_personal .row,
+.beame_problem .row,
+.process-page .row,
+.beame_results .row,
+.beame_sign .row,
+.beame_statement .row,
+.beame_terms .row,
+.beame_test .row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.beame_about .top,
+.advantage-page .top,
+.beame_problem .top,
+.beame_results .top,
+.beame_test .top {
+  margin-top: 70px;
+}
+
+.beame_blog .top,
+.beame_blog_detail .top{
+  position: relative;
+  margin-top: 110px;
+}
+
+.beame_about .move,
+.advantage-page .move,
+.beame_blog .move,
+.beame_problem .move,
+.beame_results .move {
+  display: none;
+}
+
+.beame_about .computer > img,
+.advantage-page .computer > img,
+.beame_blog .computer > img,
+.beame_problem .computer > img,
+.beame_results .computer > img {
+  width: 100%;
+}
+
+.beame_confirmmessage .confirmation-message-container,
+.beame_thankyou .confirmation-thankyou-container,
+.beame_payment .payment-container{
+    text-align: center;
+    /* background-image: url('../img/star_rev.jpg'); */
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    padding: 5rem 0;
+}
+
+.beame_personal h4.language,
+.beame_sign h4.language {
+  font-size: 16px;
+}
+
+.toggle-button{
+  padding: .25rem .75rem;
+  font-size: 1.25rem;
+  line-height: 1;
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: .25rem;
+  transition: box-shadow .15s ease-in-out;
+  cursor: pointer;
+}
+
+.el-pager li{
+  font-size: 16px;
+  font-family: 'Omnium-Medium';
+}
+
+.el-pager li.active{
+  color: #323E48;
+  border: 1px solid #00E467;
+  border-radius: 50%;
+  height: 30px;
+  min-width: 30px;
+}
+
+.el-pagination .btn-next, .el-pagination .btn-prev,
+.el-pagination button:disabled span{
+    font-size: 16px;
+    font-family: 'Omnium-ExtraBold';
+    color: #323E48;
+}
+
+.el-pagination button:disabled span{
+    color: #D9D9D9!important;
+}
+
+.head-tou2:hover{
+  background: transparent!important;
+  border: 1px solid #00e467!important;
+}
+
+.el-popper .popper__arrow{
+  display: none;
+}
+
+.route-link-wrapper .icon-text-container:hover span,
+.route-link-wrapper .icon-text-container:hover i{
+  color: #00E467;
+}
+
+.rejected-container .el-textarea{
+  font-family: 'Omnium-Medium';
+  font-size: 16px;
+}
+
+.rejected-container .el-textarea__inner{
+  border-color: #00E467;
+}
+
+.language_dropdown{
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.08);
+  border-radius: 0px 24px 0px 0px;
+}
+
+.language_dropdown .el-dropdown-menu__item{
+  font-size: 16px;
+  font-family: 'Omnium-ExtraBold';
+}
+
+.language_dropdown .el-dropdown-menu__item:not(.is-disabled):hover{
+  background-color: transparent;
+  color: #00E467;
+}
+
+@media (max-width: 768px){
+    .beame_thankyou .confirmation-thankyou-container,
+    .beame_confirmmessage .confirmation-message-container{
+        padding: 5rem 2rem;
+    }
+}
+
+@media (max-width: 570px){
+  .beame_about .top,
+  .advantage-page .top,
+  .beame_blog .top,
+  .beame_blog_detail .top{
+    margin-top: 42px;
+  }
+
+  .beame_about .move,
+  .advantage-page .move,
+  .beame_blog .move {
+    display: block;
+  }
+
+  .beame_about .move > img,
+  .advantage-page .move > img,
+  .beame_blog .move > img {
+    width: 97%;
+  }
+
+  .beame_about .computer,
+  .advantage-page .computer,
+  .beame_blog .computer {
+    display: none;
+  }
+}
+
+@media (max-width: 415px){
+  .el-pager li{
+    font-size: 12px;
+    min-width: 20px;
+    height: 20px;
+  }
+}
+
+@media (max-width: 331px){
+  .beame_thankyou .confirmation-thankyou-container,
+  .beame_confirmmessage .confirmation-message-container{
+    padding: 5rem 1rem;
+  }
+}

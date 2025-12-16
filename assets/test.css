@@ -1,0 +1,426 @@
+.beame_test .row > button {
+    text-align: center;
+    font-size: 21px;
+    font-weight: 600;
+    background-color: #f9f9f9;
+    border: none;
+    padding-bottom: 20px;
+}
+.beame_test .test {
+  width: 100%;
+  position: absolute;
+  top: 0px;
+  bottom: 0px;
+  left: 0px;
+  background-color: #f9f9f9;
+}
+.beame_test .swipea {
+  text-align: center;
+  height: 600px;
+  background-color: #f9f9f9;
+}
+.beame_test .swipea > p {
+  margin: 10px 0 0 0;
+  font-weight: 700;
+  font-size: 19px;
+}
+.beame_test .my-swipe .van-swipe-item {
+  border-radius: 4px;
+  color: #fff;
+  font-size: 20px;
+  text-align: center;
+}
+
+.beame_test .assessment > h2 {
+  margin: 0 auto;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+.beame_test .assessment > p {
+  padding: 10px 0;
+  margin: 0 auto;
+  margin-bottom: 55px;
+}
+.beame_test .assessment-button > h3 {
+  font-size: 35px;
+  margin-bottom: 20px;
+  color: #323e48;
+}
+.beame_test .assessment-button {
+  width: 100%;
+  height: 600px;
+  padding: 50px 0;
+  margin: 0 auto;
+  text-align: center;
+  border-radius: 15px;
+}
+.beame_test .assessment-button > img {
+  width: 10%;
+  margin: 50px 0 25px 0;
+  border-radius: 35px;
+}
+.beame_test .assessment-button > p {
+  color: #323e48;
+  font-size: 21px;
+}
+
+.beame_test .jump {
+  width: 35%;
+  height: 48px;
+  border: none;
+  color: #323e48;
+  font-weight: 700;
+  font-size: 21px;
+  /* margin-top: 40px; */
+  background: linear-gradient(90deg, #36ff94 0%, #00e467 100%);
+  border-radius: 30px;
+  margin-top: 30px;
+}
+.beame_test .Why,
+.beame_test .whether,
+.beame_test .worry,
+.beame_test .data,
+.beame_test .data-success {
+  width: 100%;
+  height: 600px;
+  padding: 50px 0;
+  margin: 0 auto;
+  text-align: center;
+  border-radius: 15px;
+}
+
+.beame_test .Why > h3,
+.beame_test .whether > h3,
+.beame_test .worry > h3,
+.beame_test .data > h3 {
+  font-size: 29px;
+  margin-bottom: 30px;
+  color: #323e48;
+  font-weight: 700;
+}
+
+.beame_test .Why > button,
+.beame_test .whether > button {
+  width: 40%;
+  height: 54px;
+  color: #323e48;
+  margin-bottom: 30px;
+  font-size: 19px;
+  background: #ffffff;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0px 0px 8px 0px rgba(0, 228, 103, 0.1);
+}
+/* .whether {
+  width: 100%;
+  height: 600px;
+  padding: 50px 0;
+  margin: 0 auto;
+  text-align: center;
+  border-radius: 15px;
+} */
+
+/* .whether > h3 {
+  font-size: 29px;
+  margin-bottom: 30px;
+  color: #323e48;
+} */
+
+/* .whether > button {
+  width: 40%;
+  height: 48px;
+  color: #323e48;
+  margin-bottom: 30px;
+  font-size: 19px;
+  background: #ffffff;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0px 0px 8px 0px rgba(0, 228, 103, 0.1);
+} */
+.beame_test .level {
+  width: 23%;
+  /* height: 80px; */
+  margin: 0 auto;
+  margin-top: 20px;
+  background: #fcfcfd;
+  border-radius: 8px;
+  font-size: 14px;
+  box-shadow: 0px 0px 8px 0px rgba(0, 228, 103, 0.1);
+}
+.beame_test .level > img {
+  width: 70%;
+  border-radius: 8px;
+}
+.beame_test .level > p {
+  color: #323e48;
+  margin-top: -18px;
+  padding-bottom: 5px;
+  background-color: #fcfcfd;
+  border-radius: 8px;
+}
+.beame_test .data > h4 {
+  color: #323e48;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+.beame_test .data > p {
+  color: #323e48;
+  font-size: 16px;
+  margin-top: 90px;
+  margin-bottom: 10px;
+}
+.beame_test .data > p > input {
+  margin-right: 5px;
+}
+
+.beame_test .fengqi {
+  color: #323e48 !important;
+  border: 1px solid #00e467 !important;
+  box-shadow: 0px 4px 4px 0px rgba(0, 228, 103, 0.1) !important;
+}
+.beame_test .data-success > img {
+  width: 10%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.beame_test .data-success > h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #323e48;
+  line-height: 30px;
+}
+.beame_test .data-success > a > button {
+  width: 35%;
+  height: 48px;
+  border: none;
+  font-weight: 700;
+  color: #323e48 !important;
+  margin-top: 40px;
+  font-size: 16px;
+  background: linear-gradient(90deg, #36ff94 0%, #00e467 100%);
+  border-radius: 0px 20px 0px 0px;
+}
+.beame_test .navigation {
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: 5px 0;
+}
+.beame_test .logo {
+  width: 40%;
+  margin-left: 1%;
+}
+.beame_test .my {
+  display: flex;
+  align-items: center;
+  width: 30%;
+  text-align: center;
+}
+.beame_test .my > img {
+  width: 45%;
+  margin-right: 5px;
+  margin-left: 15%;
+}
+.beame_test .my > span {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+}
+.beame_test .menu {
+  width: 30%;
+  padding-right: 10px;
+}
+
+.beame_test .logo > a > img {
+  width: 55%;
+  padding-top: 4px;
+}
+
+.beame_test .van-dialog {
+  text-align: center;
+}
+
+.beame_test .van-dropdown-menu {
+  text-align: left;
+  float: right;
+}
+
+.beame_test .indicator {
+  display: flex;
+  align-items: center;
+  padding: 20px 5%;
+  background-color: #f9f9f9;
+}
+
+.beame_test .schedule1 {
+  width: 7%;
+  height: 10px;
+  padding: 1px 1px;
+  background: #00e467;
+  border-radius: 20px 20px 20px 20px;
+}
+
+.beame_test .schedule {
+  width: 13%;
+  height: 10px;
+  padding: 1px 1px;
+  border-radius: 20px 20px 20px 20px;
+}
+
+.beame_test .Change1 {
+  background: #00e467;
+  border-radius: 20px 0px 0px 20px !important;
+}
+
+.beame_test .Change {
+  background: #00e467;
+  border-radius: 0px 20px 20px 0px !important;
+}
+
+.beame_test .Change3 {
+  background: #00e467 !important;
+  border-radius: 0px 0px 0px 0px !important;
+}
+
+.beame_test .point1 {
+  background-color: #fff !important;
+}
+
+.beame_test .point3 {
+  background: #99f4c2 !important;
+}
+
+.beame_test .point {
+  width: 8px;
+  height: 8px;
+  float: right;
+  border-radius: 20px 20px 20px 20px;
+  background-color: #00e467;
+}
+
+.beame_test .point2 {
+  width: 8px;
+  height: 8px;
+  float: left;
+  border-radius: 20px 20px 20px 20px;
+  background-color: #fff;
+}
+
+@media all and (max-width: 1281px){
+  .beame_test .Why>button,
+  .beame_test .whether>button{
+    font-size: 16px;
+  }
+}
+
+@media all and (max-width: 770px) {
+  .beame_test .top {
+    margin-top: 44px;
+  }
+  .beame_test .assessment-button > h3,
+  .beame_test .Why > h3,
+  .beame_test .whether > h3,
+  .beame_test .worry > h3,
+  .beame_test .data > h3 {
+    font-size: 26px;
+  }
+  .beame_test .assessment-button > p {
+    font-size: 19px;
+  }
+  .beame_test .jump {
+    width: 45%;
+    font-size: 19px;
+  }
+  .beame_test .Why > button {
+    width: 50%;
+  }
+  .beame_test .whether > button {
+    width: 50%;
+  }
+  .beame_test .level {
+    width: 35%;
+    font-size: 12px;
+  }
+  .beame_test .level > img {
+    width: 80%;
+  }
+  .beame_test .data > h4 {
+    font-size: 16px;
+  }
+  .beame_test .data > p {
+    margin-top: 70px;
+  }
+  .beame_test .data-success > a > button {
+    width: 40%;
+  }
+}
+
+@media all and (max-width: 560px) {
+  .beame_test .van-swipe,
+  .beame_test .swipea,
+  .beame_test .assessment-button,
+  .beame_test .Why,
+  .beame_test .whether,
+  .beame_test .worry,
+  .beame_test .data {
+    height: 500px;
+  }
+  .beame_test .assessment-button > img {
+    width: 20%;
+    margin: 0px 0 20px 0;
+  }
+  .beame_test .assessment-button > h3,
+  .beame_test .Why > h3,
+  .beame_test .whether > h3,
+  .beame_test .worry > h3,
+  .beame_test .data > h3 {
+    font-size: 21px;
+  }
+  .beame_test .assessment-button > p {
+    font-size: 17px;
+  }
+  .beame_test .jump {
+    width: 70%;
+    font-size: 17px;
+    height: 42px;
+    margin-top: 15px;
+  }
+  .beame_test .Why > button{
+    width: 80%;
+    height: 42px;
+    margin-bottom: 20px;    
+  }
+  .beame_test .whether > button {
+    width: 80%;
+    font-size: 12px;
+    height: 42px;
+    margin-bottom: 20px;
+  }
+  .beame_test .level {
+    width: 50%;
+    font-size: 12px;
+  }
+  .beame_test .level > img {
+    width: 100%;
+  }
+  .beame_test .data > h4 {
+    font-size: 14px;
+    padding: 0 10%;
+  }
+  .beame_test .data > p {
+    margin-top: 20px;
+  }
+  .beame_test .data-success > a > button {
+    width: 60%;
+  }
+  .beame_test .data-success > img {
+    width: 20%;
+  }
+  .beame_test .data-success > h3 {
+    font-size: 15px;
+    line-height: 25px;
+  }
+  .beame_test .row > button{
+    font-size: 18px;
+  }
+}

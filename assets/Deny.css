@@ -1,0 +1,64 @@
+.beame_deny .top {
+    margin-top: 110px;
+}
+
+.beame_deny .rejected-container{
+    text-align: center;
+    background-image: url('../img/star_rev.jpg');
+    background-repeat: no-repeat;
+    padding: 5rem 350px;
+}
+
+.beame_deny .rejected-container h2{
+    font-size: 24px;
+    text-transform: capitalize;
+    color: #000000;
+    margin-top: 1rem;
+}
+
+.beame_deny .rejected-container p{
+    font-size: 16px;
+    color:#000000;
+    margin: 1rem 0;
+}
+
+.beame_deny .rejected-container .submit_btn{
+    background: #00E467;
+    height: 50px;
+    width: 175px;
+    margin: 2rem auto;
+    border-radius: 50px;
+    outline: none;
+    box-shadow: none;
+    font-size: 16px;
+}
+
+@media (max-width: 1025px){   
+    .beame_deny .rejected-container{
+        padding: 5rem 250px;
+    }
+}
+
+@media (max-width: 992px){
+    .beame_deny .rejected-container{
+        padding: 5rem 150px;
+    }
+}
+
+@media (max-width: 641px){
+    .beame_deny .rejected-container{
+        padding: 5rem 100px;
+    }
+}
+
+@media (max-width: 570px){
+    .beame_deny .rejected-container{
+      padding: 5rem 50px;
+    }
+}
+
+@media (max-width: 331px){
+    .beame_deny .rejected-container{
+        padding: 5rem 1rem;
+    }
+}

@@ -1,0 +1,337 @@
+/* Variables */
+* {
+    box-sizing: border-box;
+}
+  
+body {
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    justify-content: center;
+    align-content: center;
+    height: 100vh;
+    width: 100vw;
+}
+  
+form {
+    width: 77%;
+    align-self: center;
+    box-shadow: 0px 0px 0px 0.5px rgba(50, 50, 93, 0.1),
+      0px 2px 5px 0px rgba(50, 50, 93, 0.1), 0px 1px 1.5px 0px rgba(0, 0, 0, 0.07);
+    border-radius: 7px;
+    padding: 40px;
+}
+  
+.hidden {
+    display: none;
+}
+  
+#payment-message {
+    color: rgb(105, 115, 134);
+    font-size: 16px;
+    line-height: 20px;
+    padding-top: 12px;
+    text-align: center;
+}
+  
+#payment-element {
+    margin-bottom: 24px;
+}
+
+/* Buttons and links */
+button {
+    background: #5469d4;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    border-radius: 4px;
+    border: 0;
+    padding: 12px 16px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: block;
+    transition: all 0.2s ease;
+    box-shadow: 0px 4px 5.5px 0px rgba(0, 0, 0, 0.07);
+    width: 100%;
+}
+
+button:hover {
+    filter: contrast(115%);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+/* spinner/processing state, errors */
+.spinner,
+.spinner:before,
+.spinner:after {
+  border-radius: 50%;
+}
+.spinner {
+  color: #ffffff;
+  font-size: 22px;
+  text-indent: -99999px;
+  margin: 0px auto;
+  position: relative;
+  width: 20px;
+  height: 20px;
+  box-shadow: inset 0 0 0 2px;
+  -webkit-transform: translateZ(0);
+  -ms-transform: translateZ(0);
+  transform: translateZ(0);
+}
+.spinner:before,
+.spinner:after {
+  position: absolute;
+  content: "";
+}
+.spinner:before {
+  width: 10.4px;
+  height: 20.4px;
+  background: #5469d4;
+  border-radius: 20.4px 0 0 20.4px;
+  top: -0.2px;
+  left: -0.2px;
+  -webkit-transform-origin: 10.4px 10.2px;
+  transform-origin: 10.4px 10.2px;
+  -webkit-animation: loading 2s infinite ease 1.5s;
+  animation: loading 2s infinite ease 1.5s;
+}
+.spinner:after {
+  width: 10.4px;
+  height: 10.2px;
+  background: #5469d4;
+  border-radius: 0 10.2px 10.2px 0;
+  top: -0.1px;
+  left: 10.2px;
+  -webkit-transform-origin: 0px 10.2px;
+  transform-origin: 0px 10.2px;
+  -webkit-animation: loading 2s infinite ease;
+  animation: loading 2s infinite ease;
+}
+
+@-webkit-keyframes loading {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+@keyframes loading {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@media only screen and (max-width: 570px) {
+  form {
+    width: 95%;
+  }
+}
+
+.beame_complete .row {
+  margin: 0;
+  background-color: #f2f2f2;
+}
+
+.beame_complete .hade {
+  width: 100%;
+  padding: 10px 0;
+  margin-top: 50px;
+  background: linear-gradient(90deg, #36ff94 0%, #00e467 100%);
+}
+.beame_complete .hade > a {
+  margin-left: 20px;
+  font-weight: 700;
+  display: flex;
+  font-size: 20px;
+}
+.beame_complete .hade > a > img {
+  width: 19px;
+  height: 28px;
+}
+.beame_complete .success {
+  text-align: center;
+  padding: 20px 0;
+  background-color: #f2f2f2;
+}
+.beame_complete .success img:nth-child(1) {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+}
+.beame_complete .success img:nth-child(3) {
+  width: 150px;
+  height: 28px;
+  margin-top: 10px;
+}
+.beame_complete .success > h2 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.beame_complete .time {
+  /* border-bottom: 1px solid #cccccc; */
+  padding: 10px;
+}
+.beame_complete .time > h3 {
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+.beame_complete .time > h5 {
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+.beame_complete .clinic {
+  /* border-bottom: 1px solid #cccccc; */
+  padding: 10px;
+}
+.beame_complete .clinic > h4 {
+  font-size: 23px;
+  font-weight: 600;
+}
+.beame_complete .clinic > p {
+  margin-bottom: 5px;
+  font-size: 19px;
+}
+.beame_complete .data {
+  padding: 25px 20px 30px 20px;
+}
+
+.beame_complete .data > h5 {
+  display: flex;
+  align-items: center;
+  font-size: 21px;
+  margin-bottom: 10px;
+  color: #a0a0a0;
+}
+
+.beame_complete .data > p {
+  margin-top: 40px;
+  color: #676767;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.beame_complete .data > h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.beame_complete .Reserve {
+  text-align: center;
+  padding: 50px 0;
+}
+
+.beame_complete .Reserve > h2 {
+  margin-top: 50px;
+  margin-bottom: 30px;
+  font-size: 37px;
+}
+
+.beame_complete .pay {
+  padding: 50px 0;
+}
+
+.beame_complete .map {
+  text-align: center;
+  margin-bottom: 100px !important;
+}
+
+.beame_complete .name {
+  margin-top: 150px;
+}
+
+.beame_complete .position {
+  text-align: left;
+  padding: 5% 0;
+}
+
+@media all and (max-width: 1200px) {
+    .beame_complete .position {
+      text-align: center;
+      padding: 0;
+    }
+
+    .beame_complete .position > img {
+      width: 90%;
+    }
+}
+
+@media all and (max-width: 992px) {
+  .beame_complete .hade {
+    margin-top: 0;
+  }
+  .beame_complete .hade > a {
+    font-size: 19px;
+  }
+  .beame_complete .success > h2 {
+    font-size: 24px;
+  }
+  .beame_complete .time > h5 {
+    font-size: 17px;
+  }
+  .beame_complete .clinic > h4 {
+    font-size: 19px;
+  }
+  .beame_complete .clinic > p {
+    font-size: 16px;
+  }
+  .beame_complete .data > h5 {
+    font-size: 17px;
+  }
+  .beame_complete .data > p {
+    font-size: 16px;
+    line-height: 28px;
+  }
+  .beame_complete .data > h3 {
+    font-size: 17px;
+  }
+  .beame_complete .position > img {
+    width: 95%;
+  }
+  .beame_complete .row {
+    background-color: #fff;
+  }
+  .beame_complete .success {
+    background-color: #fff;
+  }
+}
+
+@media all and (max-width: 570px) {
+  .beame_complete .hade > a > img {
+    width: 14px;
+    height: 26px;
+  }
+
+  .beame_complete .hade > a {
+    font-size: 18px;
+  }
+  
+  .beame_complete .Reserve {
+    padding: 0;
+  }
+  
+  .beame_complete .pay {
+    padding: 20px 0;
+  }
+  .beame_complete .name {
+    margin-top: 0px;
+  }
+  .beame_complete .position {
+    margin-bottom: 50px;
+  }
+}

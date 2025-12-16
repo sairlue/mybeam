@@ -1,0 +1,325 @@
+.beame_personal .file {
+    width: 100%;
+    height: 480px;
+    margin-top: 60px;
+    padding: 20px 35px;
+    border: 2px solid #00e467;
+    border-radius: 0px 60px 0px 0px;
+    position: relative;
+    margin: auto;
+    margin-top: 50px;
+}
+.beame_personal .edit {
+  float: right;
+  width: 94px;
+  height: 30px;
+  border: none;
+  color: #323e48 !important;
+  background: #00e467;
+  border-radius: 20px;
+  padding-bottom: 3px;
+}
+.beame_personal .icon {
+  margin-top: 60px;
+  width: 100%;
+  height: 80px;
+}
+
+.beame_personal .icon > img {
+  float: left;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+.beame_personal .name {
+  margin-left: 20px;
+  float: left;
+}
+
+.beame_personal .name > h4 {
+  font-size: 24px;
+  margin: 10px 0;
+  font-weight: 600;
+}
+.beame_personal .data {
+  width: 100%;
+  height: 180px;
+  margin-top: 30px;
+  float: left;
+}
+.beame_personal .Change {
+  width: 100%;
+  height: 20px;
+  float: left;
+  margin-top: 60px;
+}
+
+.beame_personal .Change > a {
+  float: left;
+  font-weight: 700;
+}
+
+.beame_personal .Change > p {
+  float: right;
+  cursor: pointer;
+  font-weight: 700;
+}
+.beame_personal .personal {
+  position: absolute;
+  left: 20px;
+  top: -15px;
+  background-color: #ffffff;
+}
+.beame_personal .personal > h3 {
+  font-size: 23px;
+  font-weight: 700;
+}
+.beame_personal .Start {
+  width: 100%;
+  /* height: 150px; */
+  padding: 40px 35px 0 35px;
+  background: #ffffff;
+  border: 2px solid #00e467;
+  border-radius: 0px 60px 0px 0px;
+  position: relative;
+  margin: auto;
+  margin-top: 30px;
+  margin-bottom: 50px;
+}
+.beame_personal .Start > span {
+  font-size: 18px;
+  font-weight: 600;
+}
+.beame_personal .Start > p {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 5px 0 15px 0;
+}
+.beame_personal .el-divider--horizontal {
+  height: 2px;
+}
+
+.beame_personal .Start > h4 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 10px 0 10px 0;
+}
+.time {
+  position: absolute;
+  left: 20px;
+  top: -15px;
+  background-color: #ffffff;
+}
+.beame_personal .time > h3 {
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.beame_personal .edit_time {
+  border: 1px solid #dcdfe6;
+  padding: 0;
+  margin-bottom: 30px;
+}
+.beame_personal .Record {
+  height: 160px;
+}
+.beame_personal .Record > div {
+  float: left;
+  margin: 2%;
+}
+.beame_personal .upload {
+  width: 25%;
+  /* height: 37px; */
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  background-color: #f2f2f2;
+  /* border: 2px solid #00e467; */
+  border-radius: 10px;
+}
+.beame_personal .upload-demo {
+  width: 100%;
+}
+.beame_personal .upload_date {
+  font-size: 21px;
+  font-weight: 600;
+  margin: 30px 0 5px 0;
+}
+.beame_personal .more {
+  width: 20%;
+  float: right;
+  height: 30px;
+  border: none;
+  background: #00e467;
+  border-radius: 20px;
+  margin-top: -30px;
+}
+.beame_personal .history {
+  width: 20%;
+  height: 30px;
+  border: none;
+  background: #00e467;
+  border-radius: 20px;
+}
+.beame_personal .delete_2 {
+  padding: 2px 7px;
+  font-size: 14px;
+  font-weight: 700;
+  background: #00e467;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  position: absolute;
+  margin-left: -52px;
+}
+.beame_personal .photo {
+  float: left;
+}
+.beame_personal .photo_img {
+  margin: auto;
+  width: 160px;
+  height: 150px;
+  margin: 0 30px;
+}
+.beame_personal .photo_record {
+  height: 200px;
+}
+.beame_personal .el-upload-dragger .el-icon-upload {
+  font-size: 80px;
+  margin: 20px 0 16px 0;
+  color: #00e467;
+  /* margin: 7px 0 0 0; */
+}
+.beame_personal .el-upload__text {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.beame_personal .schedule {
+  width: 100%;
+  margin-top: 50px;
+  padding: 0 5%;
+}
+.beame_personal .schedule > h2 {
+  font-size: 34px;
+  /* margin-bottom: 40px; */
+  font-weight: 700;
+}
+
+.beame_personal .delete-time {
+  position: relative;
+  float: left;
+  margin: 20px 20px;
+}
+.beame_personal .delete-time > img {
+  width: 150px;
+  height: 140px;
+}
+.beame_personal .delete-time > h2 {
+  font-size: 21px;
+}
+.beame_personal .delete {
+  padding: 4px 7px;
+  font-size: 14px;
+  font-weight: 700;
+  background: #00e467;
+  border-radius: 20px;
+  border: none;
+  padding-bottom: 2px;
+  cursor: pointer;
+  position: absolute;
+  /* left: 146px;
+  top: 43px; */
+}
+.beame_personal .el-button--primary {
+  padding: 12px 20px !important;
+  border: 1px solid #dcdfe6 !important;
+  border-radius: 4px !important;
+}
+.beame_personal .el-button--small {
+  padding: 12px 20px !important;
+  border: 1px solid #dcdfe6 !important;
+  margin-left: 10px !important;
+  border-radius: 4px !important;
+}
+.beame_personal .el-button--default {
+  padding: 12px 20px !important;
+  border: 1px solid #dcdfe6 !important;
+  border-radius: 4px !important;
+}
+.beame_personal .el-dialog__footer {
+  padding: 10px 20px 60px;
+}
+.beame_personal .el-date-editor {
+  width: 100% !important;
+}
+
+@media all and (max-width: 1200px) {
+  .beame_personal .photo > img {
+    margin: auto;
+    width: 140px;
+    height: 130px;
+    margin: 0 30px;
+  }
+}
+
+@media all and (max-width: 1055px) {
+  .beame_personal .photo_img {
+    width: 130px;
+    height: 120px;
+    margin: 0 25px;
+  }
+  .beame_personal .upload {
+    width: 29%;
+  }
+}
+@media all and (max-width: 992px) {
+  .beame_personal .upload {
+    width: 29%;
+  }
+  .beame_personal .history {
+    margin-bottom: 20px;
+  }
+  .beame_personal .Start {
+    margin-bottom: 0;
+  }
+}
+
+@media all and (max-width: 570px) {
+    .beame_personal .schedule {
+      padding: 0;
+    }
+    .beame_personal .delete-time {
+      margin: 20px 12px;
+    }
+    .beame_personal .name > h4 {
+      font-size: 21px;
+    }
+    .beame_personal .schedule > h2 {
+      font-size: 27px;
+    }
+    /* .upload {
+      width: 29%;
+    } */
+    .beame_personal .more {
+      width: 30%;
+    }
+    .beame_personal .photo > img {
+      margin: 10px 10px;
+    }
+    .beame_personal .Start {
+      margin-bottom: 10px;
+    }
+    .beame_personal .delete_2 {
+      margin-left: -32px;
+      margin-top: 10px;
+    }
+    .beame_personal .photo_record {
+      height: 130px;
+    }
+    .beame_personal .photo_img {
+      margin: auto;
+      width: 90px;
+      height: 90px;
+      margin: 10px 10px;
+    }
+}

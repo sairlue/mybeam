@@ -1,0 +1,85 @@
+.beame_sign .top {
+    width: 100%;
+    padding: 5px 0;
+    background: #00e467;
+}
+.beame_sign .logo {
+  display: flex;
+  align-items: center;
+}
+.beame_sign .logo > a {
+  margin-left: 5%;
+}
+.beame_sign .logo > a > img {
+  width: 28px;
+  margin-right: 10px;
+  margin-bottom: 5px;
+}
+.beame_sign .logo > h3 {
+  width: 80%;
+  font-weight: 700;
+  font-size: 21px;
+  margin: 0;
+}
+.beame_sign .head-2 {
+  float: right;
+  display: flex;
+  align-items: center;
+}
+.beame_sign .head-2 > div {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.beame_sign .head-2 > h3 {
+  margin: 5px 0 0 0;
+  font-size: 21px;
+}
+.beame_sign .head-tou-img {
+  width: 35px;
+  margin-top: 2px;
+}
+.beame_sign .el-button {
+  padding: 0;
+}
+.beame_sign .sign {
+  text-align: center;
+}
+.beame_sign .sign > img {
+  width: 287px;
+  margin-top: 100px;
+  margin-bottom: 50px;
+}
+.beame_sign .van-cell {
+  width: 40%;
+  border: 2px solid #00e467;
+  border-radius: 10px;
+  margin: auto;
+  margin-top: 20px;
+}
+.beame_sign .van-radio-group--horizontal {
+  font-size: 15px !important;
+  font-weight: 700;
+}
+.beame_sign .sign > button {
+  width: 40%;
+  padding: 10px 0;
+  border: none;
+  margin-top: 15px;
+  font-size: 19px;
+  font-weight: 600;
+  background: #00e467;
+  border-radius: 0px 20px 0px 0px;
+}
+
+@media all and (max-width: 570px) {
+  .beame_sign .sign > img {
+    width: 50%;
+  }
+  .beame_sign .van-cell {
+    width: 80%;
+  }
+  .beame_sign .sign > button {
+    width: 80%;
+  }
+}

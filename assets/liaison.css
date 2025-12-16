@@ -1,0 +1,270 @@
+.beame_liaison .row {
+    margin: 0;
+    background-color: #f2f2f2;
+}
+
+.beame_liaison .hade {
+    width: 100%;
+    padding: 10px 0;
+    margin-top: 50px;
+    background: linear-gradient(90deg, #36ff94 0%, #00e467 100%);
+}
+
+.beame_liaison .hade > a {
+    margin-left: 20px;
+    font-weight: 700;
+    display: flex;
+    font-size: 19px;
+}
+
+.beame_liaison .hade > a > img {
+    width: 17px;
+    height: 29px;
+}
+  
+.beame_liaison .step {
+    font-size: 19px;
+    text-align: center;
+    background-color: #f2f2f2;
+    margin-bottom: 20px;
+}
+
+.beame_liaison .step > img {
+    margin: 20px 0 12px 0;
+}
+
+.beame_liaison .step > span {
+    font-weight: 700;
+}
+
+.beame_liaison .input {
+  text-align: center;
+}
+
+.beame_liaison .van-cell {
+  width: 40%;
+  border: 2px solid #00e467;
+  border-radius: 10px;
+  margin: auto;
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.beame_liaison .area,
+.beame_liaison .datepicker {
+  width: 40%;
+  height: 48px;
+  padding-left: 1%;
+  background-color: #fff;
+  border-radius: 10px;
+  margin: auto;
+  margin-top: 20px;
+  border: 2px solid #00e467;
+  text-align: left;
+  font-weight: 700;
+}
+
+.beame_liaison .datepicker >>> .el-input__inner{
+  border-color: transparent;
+}
+
+.beame_liaison .datepicker >>> .el-input__prefix{
+  left: unset;
+  right: 0;
+}
+
+.beame_liaison .datepicker >>> .el-input--prefix .el-input__inner{
+  padding-left: 17px;
+}
+
+.beame_liaison .datepicker >>> .el-date-editor.el-input{
+  width: 61%;
+}
+
+.beame_liaison .subscription {
+    margin-top: 40px;
+    display: flex;
+    margin: auto;
+}
+
+.beame_liaison .subscription > input {
+  width: 16px;
+  height: 22px;
+  margin: 0;
+}
+
+.beame_liaison .input > button {
+  width: 40%;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 11px 0 11px 0;
+  margin-bottom: 100px;
+  border: none;
+  background: #00e467;
+  border-radius: 0px 10px 0px 0px;
+}
+
+.beame_liaison .van-radio-group--horizontal {
+  margin: 0 auto;
+  width: 40%;
+  margin-top: 20px;
+  border: 2px solid #00e467;
+  border-radius: 10px;
+  padding: 12px 10px;
+  font-size: 16px;
+  background-color: #fff;
+  font-weight: 700;
+}
+
+.beame_liaison .el-select {
+  width: 80%;
+}
+
+.beame_liaison .hint {
+  width: 40%;
+  margin: auto;
+  font-size: 17px;
+  margin-top: 10px;
+}
+
+@media (max-width: 1367px){
+  .beame_liaison .datepicker >>> .el-date-editor.el-input{
+    width: 59%;
+  }
+}
+
+@media all and (max-width: 992px) {
+    .beame_liaison .hade {
+      width: 100%;
+      padding: 10px 0;
+      background: linear-gradient(90deg, #36ff94 0%, #00e467 100%);
+    }
+    .beame_liaison .hade > a {
+      margin-left: 20px;
+      font-weight: 700;
+      display: flex;
+      font-size: 19px;
+    }
+    .beame_liaison .hade > a img:nth-child(1) {
+      width: 14px;
+      height: 26px;
+    }
+    .beame_liaison .hade > a img:nth-child(2) {
+      width: 20px;
+      height: 22px;
+      margin-right: 2px;
+      padding-bottom: 2px;
+    }
+    .beame_liaison .step {
+      text-align: center;
+    }
+    .beame_liaison .step > img {
+      margin: 20px 0 12px 0;
+      width: 249px;
+      height: 16px;
+    }
+    .beame_liaison .step > span {
+      font-weight: 700;
+    }
+    .beame_liaison .step span:nth-child(4) {
+      margin: 0 52px;
+    }
+    .beame_liaison .input {
+      text-align: center;
+    }
+    .beame_liaison .van-cell {
+      width: 90%;
+      border: 2px solid #00e467;
+      border-radius: 10px;
+      margin: auto;
+      margin-top: 20px;
+    }
+    .beame_liaison .hint {
+      width: 100%;
+      font-size: 14px;
+    }
+
+    .beame_liaison .subscription {
+      margin-top: 40px;
+      display: flex;
+      margin: auto;
+      width: 260px;
+    }
+
+    .beame_liaison .subscription > input {
+      width: 16px;
+      height: 22px;
+      margin: 0;
+    }
+
+    .beame_liaison .input > button {
+      width: 90%;
+      font-size: 18px;
+      font-weight: 700;
+      padding: 11px 0 11px 0;
+      margin-bottom: 100px;
+      border: none;
+      background: #00e467;
+      border-radius: 0px 10px 0px 0px;
+    }
+
+    .beame_liaison .van-radio-group--horizontal {
+      margin: 0 auto;
+      width: 90%;
+      margin-top: 20px;
+      border: 2px solid #00e467;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .beame_liaison .area,
+    .beame_liaison .datepicker {
+      width: 90%;
+      font-size: 15px;
+      padding-left: 3%;
+    }
+    .beame_liaison .hade {
+      margin-top: 0;
+    }
+    .beame_liaison .row {
+      background-color: #fff;
+    }
+    .beame_liaison .step {
+      background-color: #fff;
+    }
+    .beame_liaison .datepicker >>> .el-date-editor.el-input{
+      width: 65%;
+    }
+}
+
+@media (max-width: 769px){
+  .beame_liaison .datepicker >>> .el-date-editor.el-input{
+    width: 64%;
+  }
+}
+
+@media (max-width: 641px){
+  .beame_liaison .datepicker >>> .el-date-editor.el-input{
+    width: 62%;
+  }
+}
+
+@media all and (max-width: 570px) {
+    .beame_liaison .hade > a > img {
+      width: 16px;
+      height: 29px;
+    }
+    .beame_liaison .step > span {
+      font-size: 15px;
+    }
+    .beame_liaison .van-cell {
+      font-size: 15px;
+    }
+    .beame_liaison .el-select {
+      width: 70%;
+    }
+    .beame_liaison .datepicker >>> .el-date-editor.el-input{
+      width: 52%;
+    }
+}

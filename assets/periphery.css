@@ -1,0 +1,310 @@
+.beame_periphery .periphery {
+    padding: 50px 0;
+    background-color: #f2f2f2;
+}
+
+.beame_periphery .top{
+  padding-top: 70px;
+}
+
+.beame_periphery .periphery-head1 > img {
+    width: 100%;
+}
+
+.beame_periphery .periphery-head2 {
+    text-align: center;
+}
+
+.beame_periphery .periphery-head2 > img {
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    border-radius: 50%;
+    margin: 40px 10px 30px 10px;
+}
+
+.beame_periphery .toothbrush {
+    margin-left: 5%;
+}
+
+.beame_periphery .toothbrush > h2 {
+    font-size: 42px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.beame_periphery .price span:nth-child(2) {
+    margin: 0 20px 0 18px;
+    font-size: 34px;
+}
+
+.beame_periphery .toothbrush > img {
+    width: 90%;
+    margin: 15px 0;
+}
+
+.beame_periphery .toothbrush > h4 {
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.beame_periphery .toothbrush > h4 > img {
+    width: 24px;
+    height: 24px;
+}
+
+.beame_periphery .icon > img {
+    width: 33px;
+    height: 33px;
+    margin-right: 15px;
+}
+
+.beame_periphery .el-button {
+    width: 80%;
+    height: 70px;
+    border: none;
+    margin-top: 25px;
+    float: left;
+    font-size: 23px;
+    font-weight: 600;
+    color: #323e48 !important;
+    background: linear-gradient(90deg, #36ff94 0%, #00e467 100%);
+    border-radius: 0px 30px 0px 0px;
+}
+
+.beame_periphery .pen {
+    text-align: center;
+}
+
+.beame_periphery .pen > img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.beame_periphery .pen > h2 {
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.beame_periphery .data {
+    text-align: center;
+}
+
+.beame_periphery .van-cell {
+  width: 55%;
+  border: 2px solid #00e467;
+  border-radius: 10px;
+  margin: auto;
+  margin-top: 30px;
+}
+
+.beame_periphery .area {
+  width: 55%;
+  height: 48px;
+  padding-left: 2%;
+  background-color: #fff;
+  border-radius: 10px;
+  margin: auto;
+  margin-top: 30px;
+  border: 2px solid #00e467;
+  text-align: left;
+  font-weight: 700;
+  font-size: 16px;
+  color: #323e48;
+}
+
+.beame_periphery .data > button {
+  width: 50%;
+  height: 50px;
+  font-size: 18px;
+  border: 2px;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 45px 0 20px 0px;
+  color: rgb(10, 10, 10);
+  background: linear-gradient(90deg, #36ff94 0%, #00e467 100%);
+  border-radius: 0px 10px 0px 0px;
+  box-shadow: 0px 0px 6px 0px rgba(42, 59, 77, 0.2);
+}
+.beame_periphery .introduce {
+  padding: 50px 0;
+}
+.beame_periphery .picture {
+  text-align: center;
+  padding: 20px 0;
+}
+.beame_periphery .picture > img {
+  width: 75%;
+}
+.beame_periphery .Features > img {
+  margin-top: 50px;
+}
+.beame_periphery .Features > h2 {
+  font-size: 30px;
+  margin-top: 10px;
+  font-weight: 600;
+}
+.beame_periphery .Advantage {
+  padding: 20px 0;
+  margin-bottom: 50px;
+  border-radius: 0 0 250px 0;
+  background-image: url(../img/Frame68651.png);
+}
+.beame_periphery .Advantage > h2 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-top: 50px;
+  text-align: center;
+  margin-bottom: 80px;
+}
+.beame_periphery .illustrate {
+  text-align: center;
+}
+.beame_periphery .illustrate > img {
+  width: 45%;
+  margin-bottom: 15px;
+}
+.beame_periphery .illustrate > h4 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.beame_periphery .Buy {
+  width: 30%;
+  height: 70px;
+  border: none;
+  margin: auto;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  font-size: 23px;
+  font-weight: 600;
+  color: #323e48 !important;
+  background: linear-gradient(90deg, #36ff94 0%, #00e467 100%);
+  border-radius: 0px 30px 0px 0px;
+}
+.beame_periphery .van-collapse-item {
+  border-bottom: 1px solid #00e467;
+}
+
+@media all and (max-width: 992px) {
+    .beame_periphery .picture > img{
+      width: 95%;
+    }
+    .beame_periphery .van-cell{
+      width: 60%;
+    }
+    .beame_periphery .area{
+      width: 60%;
+    }
+    .beame_periphery .illustrate > img{
+      width: 30%;
+    }
+    .beame_periphery .Advantage{
+      background-image: none;
+      background-color: #f2f2f2;
+      border-radius: 0;
+      margin-bottom: 0;
+    }
+}
+
+@media all and (max-width: 770px) {
+    .beame_periphery .picture > img{
+      width: 100%;
+    }
+   
+    .beame_periphery .toothbrush > h2{
+      font-size: 35px;
+    }
+    .beame_periphery .price span:nth-child(2) {
+      font-size: 27px;
+    }
+    .beame_periphery .Advantage > h2{
+      font-size: 37px;
+    }
+    .beame_periphery .illustrate > img{
+      width: 30%;
+    }
+    .beame_periphery .van-cell {
+      width: 75%;
+    }
+    .beame_periphery .area {
+      width: 75%;
+    }
+    .beame_periphery .pen > h2 {
+      font-size: 29px;
+    }
+}
+
+@media all and (max-width: 570px) {
+    .beame_periphery .row>*{
+      padding-left: 0px;
+      padding-right: 0px;
+    }
+    .beame_periphery .top{
+      padding-top: 46px;
+    }
+    .beame_periphery .toothbrush > h2 {
+      font-size: 27px;
+    }
+    .beame_periphery .toothbrush > h4 {
+      font-size: 19px;
+    }
+    .beame_periphery .price span:nth-child(2) {
+      font-size: 22px;
+    }
+    .beame_periphery .el-button{
+      width: 95%;
+      height: 50px;
+      margin-top: 25px;
+      margin-bottom: 30px;
+      border-radius: 0px;
+      font-size: 21px;
+    }
+    .beame_periphery .periphery{
+      padding: 0;
+      background-color: #fff;
+    }
+    .beame_periphery .picture > img{
+      width: 100%;
+    }
+    .beame_periphery .introduce{
+      text-align: center;
+    }
+    .beame_periphery .Features > img{
+      margin-top: 0px;
+    }
+    .beame_periphery .Features>h2{
+      font-size: 21px;
+      padding: 0 5%;
+    }
+    .beame_periphery .van-collapse-item__content > div {
+      font-size: 15px;
+    }
+    .beame_periphery .Advantage {
+      background-image: none;
+      background-color: #f2f2f2;
+      border-radius: 0;
+      margin-bottom: 0;
+    }
+    .beame_periphery .Advantage > h2 {
+      padding: 0 5%;
+      font-size: 29px;
+    }
+    .beame_periphery .illustrate > img {
+      width: 35%;
+    }
+    .beame_periphery .van-cell {
+      width: 90%;
+    }
+    .beame_periphery .area {
+      width: 90%;
+    }
+    .beame_periphery .data > button {
+      width: 70%;
+    }
+    .beame_periphery .pen > h2 {
+      font-size: 25px;
+    }
+}

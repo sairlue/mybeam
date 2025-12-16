@@ -1,0 +1,70 @@
+.beame_problem .Problem {
+    padding: 0 4%;
+    margin-bottom: 40px;
+}
+
+.beame_problem .Problem-tu > img {
+  width: 100%;
+}
+
+.beame_problem .Problem > h2 {
+  margin: 60px 0 10px 0;
+  font-weight: 700;
+  font-size: 32px;
+}
+
+.beame_problem .content {
+  display: flex;
+  align-items: center;
+  font-weight: 700 !important;
+}
+
+.beame_problem section {
+  margin: 60px 0 10px;
+}
+
+.beame_problem .content > img {
+  width: 20px;
+}
+
+.beame_problem .data {
+  margin-bottom: 10px;
+  font-size: 17px;
+}
+
+.beame_problem .van-collapse-item {
+  border-bottom: 1px solid #00e467;
+}
+
+@media all and (max-width: 992px) {
+  .beame_problem .Problem > h2 {
+    font-size: 27px;
+  }
+  
+  .beame_problem .data {
+    font-size: 16px;
+  }
+}
+@media all and (max-width: 560px) {
+  .beame_problem .Problem > h2 {
+    font-size: 23px;
+  }
+  .beame_problem .data {
+    font-size: 14px;
+  }
+  .beame_problem .content {
+    font-size: 15px;
+  }
+  .beame_problem .top {
+    margin-top: 42px;
+  }
+  .beame_problem .move {
+    display: block;
+  }
+  .beame_problem .computer {
+    display: none;
+  }
+  .beame_problem .move > img {
+    width: 97%;
+  }
+}

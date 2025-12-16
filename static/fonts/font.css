@@ -1,0 +1,131 @@
+  @font-face {
+    font-family: 'modeng';
+    font-weight: normal;
+    src: url('~static/fonts/beame.ttf') format('truetype');
+  }
+
+  @font-face {
+    font-family: 'Omnium-Bold';
+    font-weight: normal;
+    src: url('~static/fonts/Omnium-Bold.otf');
+  }
+
+  @font-face {
+    font-family: 'Omnium-ExtraBold';
+    font-weight: normal;
+    src: url('~static/fonts/Omnium-ExtraBold.otf');
+  }
+
+  @font-face {
+    font-family: 'Omnium-Light';
+    font-weight: normal;
+    src: url('~static/fonts/Omnium-Light.otf');
+  }
+
+  @font-face {
+    font-family: 'Omnium-Medium';
+    font-weight: normal;
+    src: url('~static/fonts/Omnium-Medium.otf');
+  }
+
+  @font-face {
+    font-family: 'Omnium-SemiBold';
+    font-weight: normal;
+    src: url('~static/fonts/Omnium-SemiBold.otf');
+  }
+
+  @font-face {
+    font-family: 'Omnium-Thin';
+    font-weight: normal;
+    src: url('~static/fonts/Omnium-Thin.otf');
+  }
+
+
+
+
+  @font-face {
+    font-family: 'Comfortaa-Bold';
+    font-weight: normal;
+    src: url('~static/fonts/Comfortaa-Bold.ttf');
+  }
+
+  @font-face {
+    font-family: 'Comfortaa-Light';
+    font-weight: normal;
+    src: url('~static/fonts/Comfortaa-Light.ttf');
+  }
+
+  @font-face {
+    font-family: 'Comfortaa-Medium';
+    font-weight: normal;
+    src: url('~static/fonts/Comfortaa-Medium.ttf');
+  }
+
+  @font-face {
+    font-family: 'Comfortaa-Regular';
+    font-weight: normal;
+    src: url('~static/fonts/Comfortaa-Regular.ttf');
+  }
+
+  @font-face {
+    font-family: 'Comfortaa-SemiBold';
+    font-weight: normal;
+    src: url('~static/fonts/Comfortaa-SemiBold.ttf');
+  }
+
+
+  @font-face {
+    font-family: 'GenSenMaruGothicTW-Bold';
+    src: url("https://beame.oss-accelerate.aliyuncs.com/font/GenSenMaruGothicTW-Bold.ttf");
+  }
+  @font-face {
+    font-family: 'GenSenMaruGothicTW-ExtraLight';
+    src: url("https://beame.oss-accelerate.aliyuncs.com/font/GenSenMaruGothicTW-ExtraLight.ttf");
+  }
+  @font-face {
+    font-family: 'GenSenMaruGothicTW-SemiBold';
+    src: url("https://beame.oss-accelerate.aliyuncs.com/font/GenSenMaruGothicTW-SemiBold.ttf");
+  }
+  @font-face {
+    font-family: 'GenSenMaruGothicTW-Medium';
+    src: url("https://beame.oss-accelerate.aliyuncs.com/font/GenSenMaruGothicTW-Medium.ttf");
+  }
+  @font-face {
+    font-family: 'GenSenMaruGothicTW-Heavy';
+    src: url("https://beame.oss-accelerate.aliyuncs.com/font/GenSenMaruGothicTW-Heavy.ttf");
+  }
+  @font-face {
+    font-family: 'GenSenMaruGothicTW-Light';
+    src: url("https://beame.oss-accelerate.aliyuncs.com/font/GenSenMaruGothicTW-Light.ttf");
+  }
+  @font-face {
+    font-family: 'GenSenMaruGothicTW-Regular';
+    src: url("https://beame.oss-accelerate.aliyuncs.com/font/GenSenMaruGothicTW-Regular.ttf");
+  }
+
+  .test {
+    font-family: 'MMT';
+  }
+
+  *{
+    color: #323e48;
+  }
+
+  a {
+    color: #323e48 !important;
+  }
+
+
+
+  .iconfont {
+    font-family: 'modeng' !important;
+    font-size: 100px;
+    font-style: normal;
+  }
+
+
+  @media all and (max-width: 570px) {
+    .el-message-box{
+      width: 80% !important;
+    }
+  }

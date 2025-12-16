@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invoice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <style>
+       @font-face{
+            font-family: 'Omnium-Bold';
+            src: url(fonts/Omnium-Bold.otf);
+        }
+        @font-face{
+            font-family: 'Omnium-Medium';
+            src: url(fonts/Omnium-Medium.otf);
+        }
+        .omnium-bold{
+            font-family: 'Omnium-Bold';
+            font-weight: 700;
+        }
+        .omnium-medium{
+            font-family: 'Omnium-Medium';
+            font-weight: 500;
+        }
+        body{
+            color: #323E48;
+        }
+        p{
+          margin-top: 0;
+          margin-bottom: 8px;
+        }
+        table{
+          border-collapse: collapse;
+        }
+    </style>
+  </head>
+  <body>
+    <div style="width: 595px;background-color: #fff;margin: 0 auto;padding: 25px 50px;">
+        <div style="width: 595px;margin: 0 auto;">
+            <img src="img/xinglogo 1.svg" />
+        </div>
+        <div style="width: 595px;margin: 30px auto 0;">
+            <table style="width: 100%;">
+                <tr>
+                    <td style="width: 50%;vertical-align: top;">
+                        <h1 class="omnium-bold" style="font-size:36px;margin: 0;line-height: 0.8;">INVOICE</h1>
+                    </td>
+                    <td  style="width: 50%;vertical-align: top;">
+                        <div style="text-align: right;">
+                            <p class="omnium-bold" style="font-size: 14px;">YOUR COMPANY</p>
+                            <p class="omnium-medium" style="font-size: 12px;">1234 Clients Street</p>
+                            <p class="omnium-medium" style="font-size: 12px;">City, California</p>
+                            <p class="omnium-medium" style="font-size: 12px;">90210</p>
+                            <p class="omnium-medium" style="font-size: 12px;">United States</p>
+                            <p class="omnium-medium" style="font-size: 12px;">1-888-123-8910</p>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div style="width: 595px;margin: 0 auto;">
+            <table style="width: 100%;">
+                <tr>
+                    <td rowspan="2" style="width: 40%;vertical-align: top;">
+                        <p class="omnium-bold" style="font-size: 12px;color:#00E467;">Billed To</p>
+                        <div>
+                            <p class="omnium-medium" style="font-size: 12px;">Customer’s Name</p>
+                            <p class="omnium-medium" style="font-size: 12px;">Recipient Mail</p>
+                            <p class="omnium-medium" style="font-size: 12px;">1234 Clients Street</p>
+                            <p class="omnium-medium" style="font-size: 12px;">City, California</p>
+                            <p class="omnium-medium" style="font-size: 12px;">90210</p>
+                            <p class="omnium-medium" style="font-size: 12px;">United States</p>
+                            <p class="omnium-medium" style="font-size: 12px;">1-888-123-8910</p>
+                        </div>
+                    </td>
+                    <td style="width: 20%;vertical-align: top;">
+                        <p class="omnium-bold" style="font-size: 12px;color:#00E467;">Date Issued</p>
+                        <div>
+                            <p class="omnium-medium" style="font-size: 12px;">26/10/2022</p>
+                        </div>
+                    </td>
+                    <td style="width: 20%;vertical-align: top;">
+                        <p class="omnium-bold" style="font-size: 12px;color:#00E467;">Invoice Number</p>
+                        <div>
+                            <p class="omnium-medium" style="font-size: 12px;">INV-10012</p>
+                        </div>
+                    </td>
+                    <td style="width: 20%;text-align: right;vertical-align: top;">
+                        <p class="omnium-bold" style="font-size: 12px;color:#00E467;">Amount Due</p>
+                        <div>
+                            <p class="omnium-medium" style="font-size: 12px;">$1,699.48</p>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="width: 20%;vertical-align: top;">
+                        <p class="omnium-bold" style="font-size: 12px;color:#00E467;">Due Date</p>
+                        <div>
+                            <p class="omnium-medium" style="font-size: 12px;">26/11/2022</p>
+                        </div>
+                    </td>
+                    <td style="width: 20%;vertical-align: top;">
+                        <p class="omnium-bold" style="font-size: 12px;color:#00E467;">Payment Type</p>
+                        <div>
+                            <p class="omnium-medium" style="font-size: 12px;">Installment</p>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div style="padding: 1px;background-color: #00E467;margin:20px 0;width: 595px;margin: 0 auto;"></div>
+        <div style="width: 595px;margin: 0 auto;">
+            <table style="width: 100%;">
+                <tr>
+                    <th style="text-align: left;">
+                        <p class="omnium-bold" style="font-size: 12px;color:#00E467;">DESCRIPTION</p>
+                    </th>
+                    <th style="text-align: right;">
+                        <p class="omnium-bold" style="font-size: 12px;color:#00E467;">RATE</p>
+                    </th>
+                    <th style="text-align: right;">
+                        <p class="omnium-bold" style="font-size: 12px;color:#00E467;">QTY</p>
+                    </th>
+                    <th style="text-align: right;">
+                        <p class="omnium-bold" style="font-size: 12px;color:#00E467;">AMOUNT</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td style="vertical-align: top;border-bottom: 1px solid #E9E9E9;">
+                        <div style="margin-top: 20px;">
+                            <p class="omnium-medium" style="font-size: 12px;">Services</p>
+                            <p class="omnium-medium" style="font-size: 10px;">Cost of various services.</p>
+                        </div>
+                    </td>
+                    <td style="vertical-align: top;text-align: right;border-bottom: 1px solid #E9E9E9;">
+                        <div style="margin-top: 20px;">
+                            <p class="omnium-medium" style="font-size: 12px;">HKD 55.00</p>
+                            <p class="omnium-medium" style="font-size: 12px;">+Tax</p>
+                        </div>
+                    </td>
+                    <td style="vertical-align: top;text-align: right;border-bottom: 1px solid #E9E9E9;">
+                        <div style="margin-top: 20px;">
+                            <p class="omnium-medium" style="font-size: 12px;">10</p>
+                        </div>
+                    </td>
+                    <td style="vertical-align: top;text-align: right;border-bottom: 1px solid #E9E9E9;">
+                        <div style="margin-top: 20px;">
+                            <p class="omnium-medium" style="font-size: 12px;">HKD 550.00</p>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="vertical-align: top;border-bottom: 1px solid #E9E9E9;">
+                        <div style="margin-top: 20px;">
+                            <p class="omnium-medium" style="font-size: 12px;">Consulting</p>
+                            <p class="omnium-medium" style="font-size: 10px;">Consultant for your business.</p>
+                        </div>
+                    </td>
+                    <td style="vertical-align: top;text-align: right;border-bottom: 1px solid #E9E9E9;">
+                        <div style="margin-top: 20px;">
+                            <p class="omnium-medium" style="font-size: 12px;">HKD 75.00</p>
+                            <p class="omnium-medium" style="font-size: 12px;">+Tax</p>
+                        </div>
+                    </td>
+                    <td style="vertical-align: top;text-align: right;border-bottom: 1px solid #E9E9E9;">
+                        <div style="margin-top: 20px;">
+                            <p class="omnium-medium" style="font-size: 12px;">15</p>
+                        </div>
+                    </td>
+                    <td style="vertical-align: top;text-align: right;border-bottom: 1px solid #E9E9E9;">
+                        <div style="margin-top: 20px;">
+                            <p class="omnium-medium" style="font-size: 12px;">HKD 1125.00</p>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="vertical-align: top;">
+                        <div style="margin-top: 20px;">
+                            <p class="omnium-medium" style="font-size: 12px;">Materials</p>
+                            <p class="omnium-medium" style="font-size: 10px;">Cost of materials and supplies to complete job.</p>
+                        </div>
+                    </td>
+                    <td style="vertical-align: top;text-align: right;">
+                        <div style="margin-top: 20px;">
+                            <p class="omnium-medium" style="font-size: 12px;">HKD 123.39</p>
+                            <p class="omnium-medium" style="font-size: 12px;">+Tax</p>
+                        </div>
+                    </td>
+                    <td style="vertical-align: top;text-align: right;">
+                        <div style="margin-top: 20px;">
+                            <p class="omnium-medium" style="font-size: 12px;">1</p>
+                        </div>
+                    </td>
+                    <td style="vertical-align: top;text-align: right;">
+                        <div style="margin-top: 20px;">
+                            <p class="omnium-medium" style="font-size: 12px;">HKD 123.39</p>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div style="width: 595px;margin: 0 auto;">
+            <table style="margin-left: auto;width: 40%;text-align: right;">
+                <tr>
+                    <td><p class="omnium-medium" style="font-size: 12px;margin-top: 0;margin-bottom: 8px;">Original Price</p></td>
+                    <td><p class="omnium-medium" style="font-size: 12px;margin-top: 0;margin-bottom: 8px;">HKD 1,798.39</p></td>
+                </tr>
+                <tr>
+                    <td><p class="omnium-medium" style="font-size: 12px;margin-top: 0;margin-bottom: 8px;">Discount</p></td>
+                    <td><p class="omnium-medium" style="font-size: 12px;margin-top: 0;margin-bottom: 8px;">-HKD 179.84</p></td>
+                </tr>
+                <tr>
+                    <td style="border-bottom: 1px solid #E9E9E9;"><p class="omnium-medium" style="font-size: 12px;margin-top: 0;margin-bottom: 8px;">Tax</p></td>
+                    <td style="border-bottom: 1px solid #E9E9E9;"><p class="omnium-medium" style="font-size: 12px;margin-top: 0;margin-bottom: 8px;">+HKD 80.93</p></td>
+                </tr>
+                <tr>
+                    <td><p class="omnium-medium" style="font-size: 12px;margin-top: 0;margin-bottom: 8px;">Total Payment</p></td>
+                    <td><p class="omnium-medium" style="font-size: 12px;margin-top: 0;margin-bottom: 8px;">HKD 1,699.48</p></td>
+                </tr>
+                <tr>
+                    <td style="border-bottom: 2px solid #00E467;"><p class="omnium-medium" style="font-size: 12px;margin-top: 0;margin-bottom: 8px;">Deposit Requested</p></td>
+                    <td style="border-bottom: 2px solid #00E467;"><p class="omnium-medium" style="font-size: 12px;margin-top: 0;margin-bottom: 8px;">HKD 169.95</p></td>
+                </tr>
+                <tr>
+                    <td><p class="omnium-bold" style="font-size: 12px;margin-top: 0;margin-bottom: 8px;">Deposit Due</p></td>
+                    <td><p class="omnium-bold" style="font-size: 12px;margin-top: 0;margin-bottom: 8px;">HKD 169.95</p></td>
+                </tr>
+            </table>
+        </div>
+        <div style="width: 595px;margin: 0 auto;">
+            <p class="omnium-bold" style="font-size: 12px;color:#00E467;margin-top: 0;margin-bottom: 8px;">Content</p>
+            <p class="omnium-medium" style="font-size: 12px;margin-top: 0;margin-bottom: 8px;">Thank you for your business!</p>
+        </div>
+        <div style="margin-top: 20px;width: 595px;margin: 0 auto;">
+            <p class="omnium-bold" style="font-size: 12px;color:#00E467;margin-top: 0;margin-bottom: 8px;">Terms</p>
+            <p class="omnium-medium" style="font-size: 12px;margin-top: 0;margin-bottom: 8px;">Please pay within 30 days using the link in your invoice email.</p>
+        </div>
+    </div>
+  </body>
+</html>

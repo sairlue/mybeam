@@ -1,0 +1,92 @@
+.beame_forget .logo {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    background: #00e467;
+}
+
+.beame_forget .logo > a {
+    margin-left: 5%;
+    font-weight: 700;
+    font-size: 21px;
+}
+
+.beame_forget .logo > a > img {
+    width: 28px;
+    margin-right: 10px;
+    margin-bottom: 5px;
+}
+
+.beame_forget .Forget {
+    text-align: center;
+    background-image: url(../img/n1.png);
+    background-size: 100%;
+}
+  
+.beame_forget .return {
+    width: 6%;
+    margin-left: 5%;
+}
+
+.beame_forget .reset > h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 100px;
+}
+
+.beame_forget .reset > p {
+    padding: 0 10%;
+    font-weight: 500;
+    color: #151515;
+}
+
+.beame_forget .reset > h3 {
+    font-size: 21px;
+    font-weight: 600;
+    margin: 0 0 10px 0;
+}
+
+.beame_forget .van-cell {
+    width: 35%;
+    border: 2px solid #00e467;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.beame_forget .van-radio-group--horizontal {
+    font-size: 15px !important;
+    font-weight: 700;
+}
+
+.beame_forget .send {
+    width: 35%;
+    height: 44px;
+    font-size: 16px;
+    background: #00e467;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 60px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 0px 10px 0px 0px;
+    color: #323e48 !important;
+}
+
+@media all and (max-width: 570px) {
+    .beame_forget .reset > h2 {
+      font-size: 27px;
+    }
+
+    .beame_forget .van-cell {
+      width: 90%;
+    }
+
+    .beame_forget .send {
+      width: 90%;
+    }
+    
+    .beame_forget .reset > h3 {
+      font-size: 19px;
+    }
+}

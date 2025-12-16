@@ -1,0 +1,96 @@
+.beame_payment .top {
+    margin-top: 110px;
+    padding-left: 400px;
+    padding-right: 400px;
+}
+
+.beame_payment .payment-container h2{
+    font-size: 24px;
+    text-transform: capitalize;
+    color: #000000;
+    margin-top: 2rem;
+}
+
+.beame_payment .payment-container p{
+    font-size: 16px;
+    color:#000000;
+    /* width: 40%; */
+    margin: 1rem auto;
+}
+
+.beame_payment .payment-container > .bill{
+    display: flex;
+    justify-content: space-between;
+}
+
+.beame_payment .payment-container > .bill span{
+    font-size: 16px;
+    color: #000000;
+}
+
+.beame_payment .payment-container p > a{
+    text-decoration: underline;
+}
+
+.beame_payment .payment-container > .bill span:first-of-type{
+    text-transform: capitalize;
+}
+
+.beame_payment .left-star-small{
+    position: relative;
+    top: 50px;
+    left: -90px;
+}
+
+.beame_payment .right-star-medium{
+    position: relative;
+    top: -44px;
+    left: 70px;
+}
+
+.beame_payment .right-star-xs{
+    position: relative;
+    top: 31px;
+    left: 40px;
+}
+
+@media (max-width: 1135px){
+    .beame_payment .top{
+        padding-left: 250px;
+        padding-right: 250px;
+    }
+}
+
+@media (max-width: 769px){
+    .beame_payment .top {
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+}
+
+@media (max-width: 570px){
+    .beame_payment .top {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+}
+
+@media (max-width: 361px){
+    .beame_payment .right-star-medium,
+    .beame_payment .right-star-xs{
+        left: 0;
+    }
+}
+
+@media (max-width: 331px){
+    .beame_payment .left-star-small{
+        left: -58px;
+    }
+}
+
+@media (max-width: 321px){
+    .beame_payment .top {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}

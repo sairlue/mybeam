@@ -1,0 +1,105 @@
+.beame_screenshot .row {
+    margin: 0;
+    background-color: #f2f2f2;
+}
+.hade {
+  width: 100%;
+  padding: 10px 0;
+  margin-top: 50px;
+  background: linear-gradient(90deg, #36ff94 0%, #00e467 100%);
+}
+.hade > a {
+  margin-left: 20px;
+  font-weight: 700;
+  display: flex;
+  font-size: 19px;
+}
+.hade > a > img {
+  width: 17px;
+  height: 27px;
+}
+
+.time {
+  border-bottom: 1px solid #cccccc;
+  padding: 25px 20px 15px 20px;
+}
+.beame_screenshot .time > h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+.beame_screenshot .time > h5 {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #a0a0a0;
+}
+.beame_screenshot .clinic {
+  border-bottom: 1px solid #cccccc;
+  padding: 25px 20px 15px 20px;
+}
+.beame_screenshot .clinic > h4 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+.beame_screenshot .clinic > p {
+  margin-bottom: 5px;
+  color: #a0a0a0;
+  font-size: 0.95rem;
+}
+.beame_screenshot .data {
+  padding: 25px 20px 30px 20px;
+}
+.beame_screenshot .data > h5 {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #a0a0a0;
+}
+.beame_screenshot .data > p {
+  margin-top: 40px;
+  color: #676767;
+  line-height: 20px;
+}
+.beame_screenshot .data > h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+.beame_screenshot .botttom {
+  text-align: center;
+}
+.beame_screenshot .botttom > button {
+  width: 30%;
+  padding: 12px 0 12px 0;
+  border: none;
+  font-size: 19px;
+  font-weight: 700;
+  background: #00e467;
+  margin-bottom: 100px;
+  border-radius: 0px 10px 0px 0px;
+}
+
+@media all and (max-width: 992px) {
+    .beame_screenshot .hade {
+      margin-top: 0px;
+    }
+    .beame_screenshot .botttom > button {
+      width: 60%;
+    }
+    .beame_screenshot .row {
+      background-color: #ffffff;
+    }
+}
+
+@media all and (max-width: 570px) {
+  .beame_screenshot .hade > a > img {
+    width: 14px;
+    height: 26px;
+  }
+  .beame_screenshot .botttom > button {
+    font-size: 16px;
+  }
+}

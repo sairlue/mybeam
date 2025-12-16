@@ -1,0 +1,284 @@
+.beame_about .shop {
+  padding: 70px 0;
+}
+
+.beame_about .shop > h2 {
+  font-weight: 700;
+  font-size: 27px;
+  margin-left: 18px;
+}
+
+.beame_about .deta {
+  color: #323e48;
+  width: 50%;
+  float: left;
+}
+
+.beame_about .deta > img {
+  width: 30%;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.beame_about .deta > h3 {
+  font-size: 23px;
+}
+
+.beame_about .deta > p {
+  font-size: 19px;
+  margin: 0 0 10px 0;
+  display: flex;
+}
+
+.beame_about .deta > p > img {
+  width: 25px;
+  height: 25px;
+}
+
+.beame_about .deta > button {
+  width: 30%;
+  /* height: 30px; */
+  padding: 8px 0 8px 0;
+  border: 0 none;
+  color: #323e48;
+  font-weight: 700;
+  font-size: 16px;
+  background: linear-gradient(90deg, #36ff94 0%, #00e467 100%);
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.beame_about .name {
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.beame_about .cost {
+  text-align: center;
+  background: #ececec;
+  border-radius: 0px 0px 80px 0px;
+  padding-top: 20px;
+  padding-bottom: 50px;
+}
+
+.beame_about .cost > h3 {
+  font-size: 23px;
+}
+
+.beame_about .cost > p {
+  font-size: 15px;
+  line-height: 22px;
+}
+
+.beame_about .cost > img {
+  width: 85%;
+}
+
+.beame_about .ensure {
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 50px;
+}
+
+.beame_about .ensure > h3 {
+  font-size: 23px;
+}
+
+.beame_about .ensure > p {
+  font-size: 15px;
+  line-height: 22px;
+  margin: 25px 0;
+}
+
+.beame_about .ensure-mail {
+  display: flex;
+  align-items: center;
+}
+
+.beame_about .ensure-mail > img {
+  width: 30%;
+  margin-left: auto;
+  margin-right: 15px;
+}
+
+.beame_about .ensure-p > p {
+  color: #323e48;
+  margin: 5px 0;
+}
+
+.beame_about .ensure-data > img {
+  width: 23%;
+}
+
+.beame_about .ensure-button {
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  width: 40%;
+  height: 35px;
+  border-radius: 0 4px 4px 0;
+  background: #00e467;
+  margin-top: 15px;
+}
+
+.beame_about .el-button {
+  margin-right: auto;
+  margin-left: 15px;
+}
+
+.beame_about .shine {
+  padding: 80px 0;
+  background-color: #f2f2f2;
+}
+
+.beame_about .Blooming {
+  text-align: center;
+}
+
+.beame_about .form {
+  text-align: center;
+}
+
+.beame_about .form > img {
+  width: 100%;
+}
+
+.beame_about .advantage {
+  text-align: center;
+  padding: 80px 0;
+}
+
+.bottom .advantage{
+  padding: 0;
+}
+
+.beame_about .advantage > h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.beame_about .team > h4 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.beame_about .live > h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.beame_about .lasting > img {
+  width: 50%;
+  height: auto;
+}
+
+.beame_about .lasting > h4 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.beame_about .lasting > p {
+  padding: 0 5%;
+}
+
+.beame_about .Yours {
+  text-align: center;
+  background-image: url(../img/Group7058.png);
+  background-size: 100% 100%;
+  border-radius: 0 0 250px 0;
+}
+
+@media all and (max-width: 992px) {
+    .beame_about .deta{
+      width: 100%;
+      margin-left: 5%;
+    }
+    .beame_about .deta > button {
+      width: 30%;
+    }
+  
+    .beame_about .deta > img {
+      width: 30%;
+    }
+
+    .beame_about .live {
+      padding-top: 50px;
+      background-color: #f2f2f2;
+      text-align: center;
+    }
+
+    .beame_about .lasting > img {
+      width: 30%;
+    }
+
+    .beame_about .Yours {
+      background-image: none;
+      border-radius: 0;
+    }
+}
+
+@media all and (max-width: 570px) {
+    .beame_about .shop > h2 {
+      font-size: 18px;
+    }
+
+    .beame_about .deta > img {
+      width: 90%;
+    }
+  
+    .beame_about .deta > button {
+      width: 85%;
+      padding: 10px 0 10px 0;
+    }
+
+    .beame_about .deta > h3 {
+        font-size: 16px;
+    }
+
+    .beame_about .deta > p {
+        font-size: 15px;
+    }
+
+    .beame_about .name {
+      font-size: 18px;
+    }
+
+    .beame_about .advantage > h2 {
+      font-size: 27px;
+    }
+
+    .beame_about .team > img {
+      width: 25%;
+      margin: 10px 0;
+      height: auto;
+    }
+
+    .beame_about .team > h4 {
+        font-size: 19px;
+    }
+
+    .beame_about .team > p {
+        font-size: 15px;
+    }
+
+    .beame_about .live > h2 {
+      font-size: 27px;
+    }
+
+    .beame_about .lasting > img {
+      width: 25%;
+      margin: 10px 0;
+    }
+  
+    .beame_about .lasting > h4 {
+      font-size: 19px;
+    }
+
+    .beame_about .lasting > p {
+        font-size: 15px;
+    }
+}

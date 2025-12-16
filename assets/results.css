@@ -1,0 +1,106 @@
+.beame_results .light {
+    background-image: url(../img/Group6562.png);
+    text-align: center;
+    padding: 100px 0;
+    background-size: 100%;
+}
+.beame_results .light h2 {
+  font-size: 42px;
+  font-weight: 700;
+}
+.beame_results .light > p {
+  line-height: 25px;
+  margin: 5px 0;
+}
+.beame_results .case {
+  padding: 0 30px;
+}
+.beame_results .around > span {
+  font-weight: 700;
+  margin: 0 12% 10px 19%;
+}
+.beame_results .light-img > img {
+  width: 45%;
+  margin: 10px 5px;
+}
+.beame_results .light-button {
+  text-align: left;
+  padding-left: 8px;
+}
+.beame_results .light-button > h3 {
+  margin: 5px 0 10px 0;
+  font-size: 26px;
+}
+.beame_results .light-button > button {
+  padding: 2px 10px;
+  border: 2px solid #00ff6d;
+  border-radius: 20px;
+  background-color: #fff;
+  margin-right: 5px;
+  font-size: 15px;
+}
+.beame_results .light-data {
+  text-align: left;
+  padding-left: 8px;
+}
+.beame_results .light-data > h3 {
+  margin: 10px 0;
+  font-size: 23px;
+  font-weight: 600;
+}
+.beame_results .light-data > p {
+  font-size: 15px;
+  line-height: 30px;
+  margin: 0 0 80px 0;
+}
+
+@media all and (max-width: 992px) {
+  .beame_results .around > span {
+    margin: 0 20% 10px 18%;
+  }
+  .beame_results .light-img > img {
+    width: 44%;
+  }
+}
+
+@media all and (max-width: 760px) {
+  .beame_results .light-img > img {
+    width: 30%;
+  }
+  .beame_results .around > span {
+    margin: 0 10% 10px 13%;
+  }
+}
+
+@media all and (max-width: 560px) {
+  .beame_results .light-img > img {
+    width: 45%;
+  }
+  .beame_results .around > span {
+    margin: 0 10% 10px 18%;
+  }
+  .beame_results .light-data > h3 {
+    font-size: 21px;
+  }
+  .beame_results .light-button > h3 {
+    font-size: 26px;
+  }
+  .beame_results .light-button > button {
+    font-size: 14px;
+  }
+  .beame_results .light-data > p {
+    font-size: 14px;
+  }
+  .beame_results .top {
+    margin-top: 42px;
+  }
+  .beame_results .move {
+    display: block;
+  }
+  .beame_results .computer {
+    display: none;
+  }
+  .beame_results .move > img {
+    width: 97%;
+  }
+}

@@ -1,0 +1,77 @@
+.beame_terms .Privacy {
+    margin-top: 67px;
+}
+.beame_terms .pc {
+  width: 100%;
+}
+.beame_terms .move {
+  display: none;
+}
+.beame_terms .data {
+  margin: 0 auto;
+}
+.beame_terms .agreement {
+  margin: 30px 0;
+  padding: 10px 35px;
+  border-bottom: 2px solid #00e467;
+  border-top: 2px solid #00e467;
+}
+.beame_terms .agreement > p {
+  line-height: 36px;
+  font-weight: 700;
+  font-size: 20px;
+  font-family: "GenSenMaruGothicTW-Bold";
+}
+.beame_terms .data > h2 {
+  font-size: 34px;
+  margin-bottom: 20px;
+  font-family: "GenSenMaruGothicTW-Bold";
+}
+.beame_terms .data > p {
+  padding: 0 33px;
+  font-size: 20px;
+  line-height: 30px;
+  font-family: "GenSenMaruGothicTW-Light";
+}
+.beame_terms .data > p > span {
+  font-weight: 700;
+  font-family: "GenSenMaruGothicTW-Bold";
+}
+.beame_terms .el-divider {
+  background-color: #00e467;
+  margin-bottom: 80px;
+}
+
+@media all and (max-width: 992px) {
+  .beame_terms .agreement {
+    padding: 10px 10px;
+  }
+  .beame_terms .data > h2 {
+    margin-left: 10px;
+  }
+  .beame_terms .data > p {
+    padding: 0 10px;
+  }
+}
+
+@media all and (max-width: 570px) {
+  .beame_terms .Privacy {
+    margin-top: 42px;
+  }
+  .beame_terms .pc {
+    display: none;
+  }
+  .beame_terms .move {
+    display: block;
+    width: 97%;
+  }
+  .beame_terms .agreement > p {
+    font-size: 15px;
+  }
+  .beame_terms .data > h2 {
+    font-size: 21px;
+  }
+  .beame_terms .data > p {
+    font-size: 14px;
+  }
+}

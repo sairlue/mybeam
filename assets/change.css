@@ -1,0 +1,109 @@
+.beame_change .logo {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    background: #00e467;
+}
+
+.beame_change .logo > a {
+    margin-left: 5%;
+    font-weight: 700;
+    font-size: 21px;
+}
+
+.beame_change .logo > a > img {
+    width: 28px;
+    margin-right: 10px;
+    margin-bottom: 5px;
+}
+
+.beame_change .Password {
+    text-align: center;
+    padding: 50px 0;
+    background-image: url(../img/n1.png);
+    background-size: 100%;
+}
+
+.beame_change .Password > h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-top: 100px;
+}
+
+.beame_change .body2 {
+    width: 40%;
+    margin: auto;
+    padding-top: 40px;
+    background-color: #ffffff;
+}
+
+.beame_change .body2 .el-input__inner {
+  border: 3px solid #00e467 !important;
+  border-radius: 10px;
+  height: 45px;
+}
+
+.beame_change .body2-1 {
+  position: relative;
+  margin-bottom: 50px;
+}
+
+.beame_change .body2-3 {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.beame_change .body2-4 {
+  padding: 0 5px;
+  height: 20px;
+  background-color: #ffffff;
+  position: absolute;
+  left: 10px;
+  top: -10px;
+}
+
+.beame_change .body2-3-1 {
+  position: relative;
+  margin-top: 50px;
+}
+
+.beame_change .body2-4-1 {
+  padding: 0 5px;
+  height: 20px;
+  background-color: #ffffff;
+  position: absolute;
+  left: 10px;
+  top: -10px;
+}
+
+.beame_change .body2-5 {
+  margin-top: 10px;
+  text-align: left;
+}
+
+.beame_change .body2-8 {
+  width: 100%;
+  height: 44px;
+  font-size: 18px;
+  background: #00e467;
+  border: none;
+  margin-top: 80px;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 0px 10px 0px 0px;
+  color: #323e48 !important;
+}
+@media all and (max-width: 570px) {
+  .beame_change .body2 {
+    width: 90%;
+  }
+
+  .beame_change .Password > h2 {
+    font-size: 28px;
+  }
+
+  .beame_change .Password {
+    padding: 0 0 100px 0;
+  }
+}
+  

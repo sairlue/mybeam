@@ -1,0 +1,94 @@
+.beame_edit .container-xl {
+    padding: 100px 0 150px 0;
+    background-color: #f2f2f2;
+}
+
+.beame_edit .archives {
+    width: 60%;
+    margin: auto;
+    text-align: center;
+    border-radius: 0px 100px 0px 0px;
+    background-color: #ffffff;
+}
+
+.beame_edit .archives > h3 {
+  font-size: 28px;
+  margin-top: 50px;
+  margin-bottom: 15px;
+}
+
+.beame_edit .avatar{
+    width: 100px;
+    height: 100px;
+    display: block;
+    border-radius: 50%;
+}
+
+.beame_edit .data {
+  text-align: center;
+}
+
+.beame_edit .van-cell {
+  width: 50%;
+  margin: auto;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  margin-top: 25px;
+  border: 2px solid #00e467;
+}
+
+.beame_edit .giveup {
+  width: 50%;
+  height: 44px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 50px;
+  background-color: #ffffff;
+  border: 3px solid #00e467;
+  border-radius: 0px 10px 0px 0px;
+}
+
+.beame_edit .Submit {
+  width: 50%;
+  height: 44px;
+  margin: 20px 0;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #36ff94 0%, #00e467 100%);
+  border-radius: 0px 10px 0px 0px;
+}
+
+@media all and (max-width: 992px) {
+  .beame_edit .container-xl {
+    padding: 0;
+    background-color: #ffffff;
+  }
+  .beame_edit .archives {
+    width: 100%;
+    border-radius: none;
+  }
+  .beame_edit .van-cell {
+    width: 60%;
+  }
+  .beame_edit .Submit {
+    width: 60%;
+  }
+  .beame_edit .giveup {
+    width: 60%;
+  }
+}
+
+@media all and (max-width: 570px) {
+  .beame_edit .van-cell {
+    width: 90%;
+  }
+  
+  .beame_edit .Submit {
+    width: 90%;
+  }
+
+  .beame_edit .giveup {
+    width: 90%;
+  }
+}
